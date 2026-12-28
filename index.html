@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080d18">
+  <meta name="description" content="The portfolio of Shirish Maharjan, a BCA student and aspiring frontend developer in Lalitpur, Nepal.">
+  <title>Shirish Maharjan — Frontend Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header" id="top">
+    <nav class="navigation container" aria-label="Main navigation">
+      <a class="brand" href="#top" aria-label="Shirish Maharjan home">
+        <span class="brand-mark">S<span>.</span></span>
+        <span class="brand-name">Shirish<span class="brand-dot">.</span></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-menu" aria-label="Open navigation menu">
+        <span></span><span></span>
+      </button>
+      <div class="nav-menu" id="primary-menu">
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a class="nav-contact" href="#contact">Let's talk <span aria-hidden="true">↗</span></a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero section-shell" aria-labelledby="hero-title">
+      <div class="hero-glow hero-glow-one"></div>
+      <div class="hero-glow hero-glow-two"></div>
+      <div class="container hero-layout">
+        <div class="hero-copy reveal">
+          <p class="eyebrow"><span class="status-dot"></span> AVAILABLE FOR LEARNING & COLLABORATION</p>
+          <h1 id="hero-title">Hi, I'm <span class="gradient-text">Shirish<br class="desktop-break"> Maharjan.</span></h1>
+          <p class="hero-role">Frontend Developer <span class="role-divider">/</span> BCA Student</p>
+          <p class="hero-intro">I’m building my foundation in web development and turning curiosity into thoughtful, responsive digital experiences.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#projects">View My Work <span aria-hidden="true">↗</span></a>
+            <a class="button button-secondary" href="#contact">Contact Me <span aria-hidden="true">→</span></a>
+          </div>
+          <div class="hero-meta">
+            <span class="meta-line"></span>
+            <span>Based in Lalitpur, Nepal</span>
+          </div>
+        </div>
+        <div class="hero-art reveal" aria-hidden="true">
+          <div class="orbit orbit-outer"></div>
+          <div class="orbit orbit-inner"></div>
+          <div class="orbit-node node-top"></div>
+          <div class="orbit-node node-side"></div>
+          <div class="code-window">
+            <div class="window-top">
+              <span class="window-lights"><i></i><i></i><i></i></span>
+              <span class="window-file">hello-world.js</span>
+              <span class="window-spacer"></span>
+            </div>
+            <div class="code-content">
+              <p><span class="code-line">01</span> <span class="code-purple">const</span> <span class="code-blue">developer</span> = {</p>
+              <p><span class="code-line">02</span> &nbsp; name: <span class="code-green">'Shirish'</span>,</p>
+              <p><span class="code-line">03</span> &nbsp; focus: <span class="code-green">'Frontend'</span>,</p>
+              <p><span class="code-line">04</span> &nbsp; learning: <span class="code-orange">'every day'</span></p>
+              <p><span class="code-line">05</span> };</p>
+              <p class="code-spacer"><span class="code-line">06</span></p>
+              <p><span class="code-line">07</span> <span class="code-purple">const</span> <span class="code-blue">nextStep</span> = <span class="code-purple">()</span> =&gt; {</p>
+              <p><span class="code-line">08</span> &nbsp; buildSomething<span class="code-purple">();</span></p>
+              <p><span class="code-line">09</span> };</p>
+              <p class="code-cursor"><span class="code-line">10</span> <span class="cursor-block"></span></p>
+            </div>
+          </div>
+          <div class="floating-chip chip-html"><span class="chip-icon">&lt;/&gt;</span> HTML + CSS</div>
+          <div class="floating-chip chip-js"><span class="chip-icon">JS</span> Learning JavaScript</div>
+          <div class="art-caption"><span></span> Building one line at a time</div>
+        </div>
+      </div>
+      <a class="scroll-cue" href="#about"><span></span> SCROLL TO EXPLORE</a>
+    </section>
+
+    <section class="section section-about" id="about" aria-labelledby="about-title">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">01 / A LITTLE ABOUT ME</p>
+          <h2 id="about-title">Curiosity today.<br><span class="muted-heading">Craft for tomorrow.</span></h2>
+        </div>
+        <div class="about-grid">
+          <div class="about-copy reveal">
+            <p class="lead-copy">I am a passionate BCA student at DAV College with an interest in frontend web development and modern technologies.</p>
+            <p>I enjoy learning how websites work and building clean, responsive, and user-friendly web interfaces. I am currently developing my skills in HTML, CSS, JavaScript, and programming fundamentals.</p>
+            <div class="about-note"><span class="note-icon" aria-hidden="true">✳</span><span>Always learning, always building.</span></div>
+          </div>
+          <div class="profile-details reveal">
+            <div class="detail-card">
+              <span class="detail-label">DATE OF BIRTH</span>
+              <span class="detail-value">04/16/2008</span>
+            </div>
+            <div class="detail-card">
+              <span class="detail-label">LOCATION</span>
+              <span class="detail-value">Gabahal, Lalitpur</span>
+            </div>
+            <div class="detail-card detail-card-wide">
+              <span class="detail-label">CAREER OBJECTIVE</span>
+              <span class="detail-value detail-description">My goal is to become a skilled frontend developer, improve my programming knowledge, and build meaningful digital experiences.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-education" id="education" aria-labelledby="education-title">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">02 / THE LEARNING PATH</p>
+          <h2 id="education-title">Education & <span class="muted-heading">growth.</span></h2>
+          <p class="section-subtitle">A strong foundation for the things I want to build next.</p>
+        </div>
+        <div class="education-card reveal">
+          <div class="education-marker"><span></span></div>
+          <div class="education-main">
+            <div class="education-topline">
+              <span class="education-tag">UNDERGRADUATE</span>
+              <span class="education-period">CURRENTLY STUDYING</span>
+            </div>
+            <h3>Bachelor of Computer Applications</h3>
+            <p class="education-college">DAV College <span>·</span> Nepal</p>
+            <p class="education-description">Exploring computer applications, programming fundamentals, and the building blocks of modern technology.</p>
+          </div>
+          <div class="education-semester">
+            <span class="semester-number">01</span>
+            <span>FIRST<br>SEMESTER</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-skills" id="skills" aria-labelledby="skills-title">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">03 / WHAT I'M LEARNING</p>
+          <h2 id="skills-title">Tools of the <span class="muted-heading">trade.</span></h2>
+          <p class="section-subtitle">Growing my skills through practice, curiosity, and a lot of making.</p>
+        </div>
+        <div class="skills-grid">
+          <article class="skill-card reveal">
+            <span class="skill-icon icon-markup">&lt;/&gt;</span>
+            <h3>HTML5</h3><p>Semantic structure for the web.</p>
+            <span class="skill-level"><span style="--level: 68%"></span></span><span class="level-label">Learning</span>
+          </article>
+          <article class="skill-card reveal">
+            <span class="skill-icon icon-style">✳</span>
+            <h3>CSS3</h3><p>Layouts, styling, and visual details.</p>
+            <span class="skill-level"><span style="--level: 62%"></span></span><span class="level-label">Learning</span>
+          </article>
+          <article class="skill-card reveal">
+            <span class="skill-icon icon-script">JS</span>
+            <h3>JavaScript Basics</h3><p>Learning to bring interfaces to life.</p>
+            <span class="skill-level"><span style="--level: 38%"></span></span><span class="level-label">Foundations</span>
+          </article>
+          <article class="skill-card reveal">
+            <span class="skill-icon icon-c">C</span>
+            <h3>C Programming</h3><p>Building programming fundamentals.</p>
+            <span class="skill-level"><span style="--level: 35%"></span></span><span class="level-label">Foundations</span>
+          </article>
+          <article class="skill-card reveal">
+            <span class="skill-icon icon-responsive">▣</span>
+            <h3>Responsive Design</h3><p>Layouts that adapt to every screen.</p>
+            <span class="skill-level"><span style="--level: 52%"></span></span><span class="level-label">Learning</span>
+          </article>
+          <article class="skill-card reveal">
+            <span class="skill-icon icon-computer">⌘</span>
+            <h3>Computer Basics</h3><p>Comfortable with everyday computing.</p>
+            <span class="skill-level"><span style="--level: 65%"></span></span><span class="level-label">Learning</span>
+          </article>
+          <article class="skill-card reveal">
+            <span class="skill-icon icon-office">▤</span>
+            <h3>MS Office</h3><p>Documents, presentations, and more.</p>
+            <span class="skill-level"><span style="--level: 60%"></span></span><span class="level-label">Learning</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-projects" id="projects" aria-labelledby="projects-title">
+      <div class="container">
+        <div class="section-heading project-heading reveal">
+          <div>
+            <p class="eyebrow">04 / SELECTED PRACTICE</p>
+            <h2 id="projects-title">Ideas into <span class="muted-heading">interfaces.</span></h2>
+          </div>
+          <p class="section-subtitle">Small projects, meaningful progress. Each one is a chance to learn something new.</p>
+        </div>
+        <div class="projects-grid">
+          <article class="project-card reveal">
+            <div class="project-preview preview-portfolio">
+              <div class="preview-browser"><span></span><span></span><span></span></div>
+              <div class="mini-portfolio">
+                <div class="mini-nav"></div>
+                <div class="mini-hero"><span></span><i></i><b></b></div>
+                <div class="mini-blocks"><span></span><span></span><span></span></div>
+              </div>
+              <span class="project-index">01</span>
+            </div>
+            <div class="project-content">
+              <div class="project-type">WEB DESIGN <span>·</span> PRACTICE</div>
+              <h3>Personal Portfolio Website</h3>
+              <p>A responsive personal portfolio built using HTML and CSS.</p>
+              <div class="project-footer"><div class="tech-list"><span>HTML5</span><span>CSS3</span></div><span class="project-arrow" aria-hidden="true">↗</span></div>
+            </div>
+          </article>
+          <article class="project-card reveal">
+            <div class="project-preview preview-calculator">
+              <div class="calculator-ui">
+                <div class="calc-display"><span>CALCULATOR</span><b>1,024</b></div>
+                <div class="calc-keys"><i></i><i></i><i></i><i class="calc-accent"></i><i></i><i></i><i></i><i class="calc-accent"></i><i></i><i></i><i></i><i class="calc-accent"></i><i></i><i></i><i></i><i class="calc-equals"></i></div>
+              </div>
+              <span class="project-index">02</span>
+            </div>
+            <div class="project-content">
+              <div class="project-type">INTERACTIVE UI <span>·</span> PRACTICE</div>
+              <h3>Simple Calculator</h3>
+              <p>A basic calculator for performing arithmetic operations.</p>
+              <div class="project-footer"><div class="tech-list"><span>HTML</span><span>CSS</span><span>JavaScript</span></div><span class="project-arrow" aria-hidden="true">↗</span></div>
+            </div>
+          </article>
+          <article class="project-card reveal">
+            <div class="project-preview preview-landing">
+              <div class="landing-ui">
+                <div class="landing-nav"><span></span><i></i><i></i><i></i></div>
+                <div class="landing-body"><div><span></span><b></b><i></i></div><span class="landing-orb"></span></div>
+                <div class="landing-foot"><i></i><i></i><i></i></div>
+              </div>
+              <span class="project-index">03</span>
+            </div>
+            <div class="project-content">
+              <div class="project-type">LANDING PAGE <span>·</span> PRACTICE</div>
+              <h3>Landing Page Design</h3>
+              <p>A modern landing page with a clean layout and navigation.</p>
+              <div class="project-footer"><div class="tech-list"><span>HTML</span><span>CSS</span></div><span class="project-arrow" aria-hidden="true">↗</span></div>
+            </div>
+          </article>
+        </div>
+        <p class="projects-note"><span>✦</span> Practice projects — learning by doing, one project at a time.</p>
+      </div>
+    </section>
+
+    <section class="section section-personal" aria-label="Soft skills and interests">
+      <div class="container personal-grid">
+        <div class="personal-panel reveal">
+          <p class="eyebrow">05 / HOW I WORK</p>
+          <h2>Good work starts<br>with <span class="muted-heading">good people.</span></h2>
+          <div class="tag-list">
+            <span>Problem Solving</span><span>Communication</span><span>Teamwork</span><span>Creativity</span><span>Continuous Learning</span>
+          </div>
+        </div>
+        <div class="personal-panel interests-panel reveal">
+          <p class="eyebrow">06 / WHAT SPARKS CURIOSITY</p>
+          <h2>Always exploring<span class="gradient-text">.</span></h2>
+          <ul class="interest-list">
+            <li><span class="interest-symbol">⌘</span> Web Development <span class="interest-arrow">↗</span></li>
+            <li><span class="interest-symbol">{ }</span> Programming <span class="interest-arrow">↗</span></li>
+            <li><span class="interest-symbol">✳</span> Learning New Technologies <span class="interest-arrow">↗</span></li>
+            <li><span class="interest-symbol">◈</span> UI/UX Design <span class="interest-arrow">↗</span></li>
+            <li><span class="interest-symbol">⌕</span> Exploring Technology <span class="interest-arrow">↗</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-contact" id="contact" aria-labelledby="contact-title">
+      <div class="contact-glow"></div>
+      <div class="container contact-layout reveal">
+        <div class="contact-copy">
+          <p class="eyebrow">07 / LET'S CONNECT</p>
+          <h2 id="contact-title">Have an idea?<br><span class="muted-heading">Let's make it real.</span></h2>
+          <p>I’m always glad to connect, learn from others, and explore opportunities to grow.</p>
+          <a class="contact-email" href="mailto:mhrznshirish5@gaol.com">mhrznshirish5@gaol.com <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="contact-info">
+          <a class="contact-item" href="tel:+97797684004576">
+            <span class="contact-icon" aria-hidden="true">↗</span>
+            <span><small>PHONE</small><strong>+977 97684004576</strong></span>
+            <span class="contact-item-arrow" aria-hidden="true">↗</span>
+          </a>
+          <div class="contact-item">
+            <span class="contact-icon" aria-hidden="true">⌖</span>
+            <span><small>LOCATION</small><strong>Gabahal, Lalitpur, Nepal</strong></span>
+          </div>
+          <div class="contact-availability"><span class="status-dot"></span> Open to learning & collaboration</div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="footer-brand" href="#top">Shirish<span>.</span></a>
+      <p>BCA First Semester <span>·</span> DAV College, Nepal</p>
+      <p class="copyright">© <span id="current-year">2026</span> Shirish Maharjan</p>
+    </div>
+  </footer>
+</body>
+</html
